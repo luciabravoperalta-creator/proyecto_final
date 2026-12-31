@@ -170,10 +170,13 @@ python scripts/05_analisis.py
 
 El script 02 se detiene al alcanzar el límite diario de Open-Meteo: basta con volver a ejecutarlo al día siguiente. Los archivos en bruto ya están incluidos en data/raw/, por lo que se puede saltar directamente al paso 03.
 
+Contraste de hipótesis (scripts/06_contrastes.py)
+Con la prueba de Mann-Whitney, la ocupación de Haute-Savoie es significativamente mayor que la del resto de Francia en invierno (mediana 61,0 % frente a 44,7 %; p < 0,001) y en verano (69,4 % frente a 62,7 %; p < 0,001). En entretiempo no hay diferencia significativa (p = 0,30). La prueba de Kruskal-Wallis muestra que la ocupación cambia según la temporada en toda Francia (p < 0,001).
+
 11. Herramientas
 Python y pandas para la obtención, limpieza, unión y análisis de los datos
 Visual Studio Code como entorno de desarrollo
 Google Sheets para el dashboard
 GitHub para el repositorio
-12. Autora
+
 
